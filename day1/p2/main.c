@@ -47,5 +47,6 @@ int main(void) {
 
   printf("%d\n", (id_freq_list[0].id * id_freq_list[1].id * id_freq_list[2].id));
 
+  fclose(fp);
   return 0;
 }
